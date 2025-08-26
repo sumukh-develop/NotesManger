@@ -1,0 +1,1 @@
+MongoDB is a NoSQL, document-oriented database that stores data in flexible JSON-like BSON format. It supports high scalability, schema-less design, and powerful querying. Features include replication, sharding, indexing, aggregation framework, and horizontal scaling. It is ideal for handling large, unstructured, or rapidly changing data in modern applications.
